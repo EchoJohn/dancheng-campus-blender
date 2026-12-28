@@ -9,13 +9,13 @@
 <meta property="og:title" content="郸城一高与郸城一中">
 <meta property="og:image" content="https://echojohn.github.io/dancheng-campus-blender/images/DC_01.jpg">
 <link rel="icon" href="viewer/campus.svg" type="image/svg+xml">
-<link rel="stylesheet" href="viewer/style.css">
+<link rel="stylesheet" href="viewer/style.css?v=2">
 <link rel="modulepreload" href="viewer/geometry.js">
 <link rel="modulepreload" href="viewer/engine.js">
 <link rel="preload" href="model/manifest.json" as="fetch" crossorigin>
-<script type="module" src="viewer/app.js"></script>
+<script type="module" src="viewer/app.js?v=2"></script>
 </head>
-<body>
+<body class="poster">
 <svg aria-hidden="true" style="display:none" xmlns="http://www.w3.org/2000/svg">
   <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 18 6M6 6h12v12"/></symbol>
   <symbol id="get" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
@@ -76,7 +76,7 @@
     </div>
   </aside>
   <div id="hints">
-    <button id="help" class="float" aria-haspopup="dialog"><svg><use href="#info"/></svg><span>预览说明</span></button>
+    <button id="help" class="float" aria-haspopup="dialog" aria-label="预览说明"><svg><use href="#info"/></svg><span>预览说明</span></button>
     <span class="hint desktop"><svg><use href="#hand"/></svg>拖动旋转　滚轮缩放　右键平移</span>
     <span class="hint touch">单指旋转　双指缩放或平移</span>
   </div>
@@ -87,13 +87,13 @@
   <div class="toast" id="message" role="status" hidden></div>
   <div id="loading" aria-live="polite">
     <img src="images/DC_01.jpg" alt="双校区全景" fetchpriority="high">
+    <div class="static"><a href="https://github.com/EchoJohn/dancheng-campus-blender/blob/main/docs/GALLERY.md">浏览渲染图</a>　<a href="https://github.com/EchoJohn/dancheng-campus-blender/blob/main/docs/model/campus.stl">GitHub 白模</a></div>
     <div class="meter"><strong id="progress">正在载入双校区</strong><progress max="1" value="0" aria-label="载入进度"></progress></div>
   </div>
   <div id="fallback" hidden>
     <img id="still" src="images/DC_01.jpg" alt="双校区全景">
     <div class="float"><b id="reason">当前设备无法启用三维视图</b><span>下方可浏览渲染图</span><button id="retry">重新加载</button></div>
   </div>
-  <noscript><div class="static">启用 JavaScript 后可旋转模型，也可以<a href="https://github.com/EchoJohn/dancheng-campus-blender/blob/main/docs/model/campus.stl">在 GitHub 查看白模</a>。</div></noscript>
 </main>
 <footer>
   <nav id="views" aria-label="常用取景点"></nav>
@@ -102,14 +102,14 @@
     <a href="https://github.com/EchoJohn/dancheng-campus-blender/blob/main/NOTICE.md" target="_blank" rel="noopener">EchoJohn　·　CC BY-NC-SA 4.0</a>
   </div>
 </footer>
-<dialog id="about">
-  <div class="dhead"><h2>预览说明</h2><button class="icon close" aria-label="关闭"><svg><use href="#cross"/></svg></button></div>
+<dialog id="about" aria-labelledby="aboutTitle">
+  <div class="dhead"><h2 id="aboutTitle">预览说明</h2><button class="icon close" aria-label="关闭"><svg><use href="#cross"/></svg></button></div>
   <p>GitHub 站内可直接预览的 STL 白模上限为 10 MB。这个彩色网页也采用了轻量模型，门窗、树木、材质和光影与完整工程有差别。选择「看原图」可对照 Blender 渲染。</p>
   <p id="instructions">拖动旋转，滚轮缩放，右键或按住 Shift 拖动平移。双击可放大局部。触屏可用双指平移与缩放。键盘方向键调整视角，+ 和 − 缩放，Home 复位。</p>
   <p>模型按公开影像估建，未经实地测绘。原创模型与图像采用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans" rel="noopener" target="_blank">CC BY-NC-SA 4.0</a>，仅限非商业使用。分享时请署名、注明改动，并以相同方式共享改编作品。</p>
   <div class="dlinks"><a href="https://github.com/EchoJohn/dancheng-campus-blender/blob/main/docs/model/campus.stl" target="_blank" rel="noopener">GitHub 白模 ↗</a><a href="https://github.com/EchoJohn/dancheng-campus-blender/releases/tag/v1.0.0" target="_blank" rel="noopener">精细版与完整图册 ↗</a></div>
 </dialog>
-<dialog id="gallery">
+<dialog id="gallery" aria-labelledby="photoTitle">
   <div class="dhead"><h2 id="photoTitle">双校区全景</h2><button class="icon close" aria-label="关闭原图"><svg><use href="#cross"/></svg></button></div>
   <img id="photo" alt="Blender 渲染图">
   <div class="dlinks"><button id="prev" aria-label="上一张">← 上一张</button><span id="counter"></span><button id="nextPic" aria-label="下一张">下一张 →</button></div>

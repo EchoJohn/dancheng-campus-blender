@@ -380,14 +380,16 @@ canvas.addEventListener('webglcontextlost',e=>{
   e.preventDefault();usePhotos('三维视图已暂停');
 });
 async function start() {
+  document.body.classList.remove('poster');
   select(selected,false,false);
   try {
-    const source=fetch('./model/manifest.json').then(r=>r.json());
     renderer=engine(canvas);
     const paintImage=new Image();
     paintImage.src='./model/paint.png';
     paintImage.decode().then(()=>{renderer.uploadPaint(paintImage);draw()}).catch(()=>{});
-    manifest=await source;
+    const response=await fetch('./model/manifest.json');
+    if (!response.ok) throw Error('Manifest '+response.status);
+    manifest=await response.json();
     const model=await readModel(manifest.overview,n=>{
       el('progress').textContent='载入双校区 '+Math.min(99,Math.floor(n*100))+'%';
       el('loading').querySelector('progress').value=n;
