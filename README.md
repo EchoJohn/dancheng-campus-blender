@@ -6,8 +6,6 @@
 
 **[在线预览彩色 3D 模型](https://echojohn.github.io/dancheng-campus-blender/)**　·　[下载精细版 Blender 工程](https://github.com/EchoJohn/dancheng-campus-blender/releases/download/v1.0.0/dancheng-campus-1.0.0.blend)
 
-> 受 GitHub 预览限制，在线模型简化了门窗、植被和材质。[站内单色预览](docs/model/campus.stl)的文件上限为 [10 MB](https://docs.github.com/en/repositories/working-with-files/using-files/working-with-non-code-files#3d-file-viewer)。
-
 两座校园共用一个可编辑的 Blender 工程。
 
 **渲染示例**　[《这个赛道怎么能没有郸城一高》](https://v.douyin.com/K-nRNqtEx9c/)
