@@ -1,0 +1,18 @@
+﻿Model values [23.673  3.6    0.4    4.115  9.4    3.55  18.4   38.55 ]
+baike46 RMS pixel residual 2.31
+st_dorm1_013 RMS pixel residual 1.38
+baike45 RMS pixel residual 1.36
+baike36 RMS pixel residual 2.08
+Best fit [23.748  3.632  0.391  4.116  9.459  3.547 18.437 38.569]
+baike46 RMS pixel residual 2.14
+st_dorm1_013 RMS pixel residual 1.37
+baike45 RMS pixel residual 1.38
+baike36 RMS pixel residual 2.04
+Best fit [23.992  3.673  0.424  4.091  9.584  3.574 18.448 38.542]
+baike46 RMS pixel residual 1.98
+Best fit [23.826  3.625  0.491  4.121  9.443  3.581 18.287 38.524]
+st_dorm1_013 RMS pixel residual 1.32
+Best fit [23.496  3.584  0.339  4.137  9.23   3.54  18.387 38.536]
+baike45 RMS pixel residual 1.33
+Best fit [23.239  3.559  0.406  4.11   9.31   3.463 18.367 38.509]
+baike36 RMS pixel residual 1.91

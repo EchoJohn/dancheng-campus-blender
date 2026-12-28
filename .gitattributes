@@ -1,0 +1,11 @@
+* text=auto eol=lf
+# The resource manifest is hashed byte for byte on all platforms.
+assets/pbr/manifest.json -text
+*.hdr binary
+*.jpg binary
+*.png binary
+*.pdf binary
+*.blend binary
+*.py text eol=lf
+*.md text eol=lf
+*.html text eol=lf

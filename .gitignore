@@ -1,0 +1,25 @@
+# Local builds, testing and downloaded release packages
+/build/
+/rebuild/
+/out/
+/output/
+/renders/
+/thumbs/
+/教学区详图/
+*.blend
+*.blend[0-9]*
+*.blend@
+*.zip
+*.part
+*.log
+*.tmp
+*.bak
+*.py[cod]
+__pycache__/
+.venv/
+.env
+.env.*
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

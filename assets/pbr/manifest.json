@@ -1,0 +1,510 @@
+{
+  "asphalt": {
+    "asset": "asphalt_02",
+    "authors": [
+      "Rob Tuytel"
+    ],
+    "dimensions_m": [
+      3.0,
+      3.0
+    ],
+    "downloads": {
+      "diff": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_02/asphalt_02_diff_2k.jpg",
+      "disp": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_02/asphalt_02_disp_2k.jpg",
+      "rough": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_02/asphalt_02_rough_2k.jpg"
+    },
+    "files": {
+      "diff": "asphalt_diff.jpg",
+      "disp": "asphalt_disp.jpg",
+      "rough": "asphalt_rough.jpg"
+    },
+    "license": "CC0",
+    "license_url": "https://polyhaven.com/license",
+    "repository": "Poly Haven",
+    "sha256": {
+      "diff": "28f5ba8690553f192c0e5e1a5ff40f34765b4b93f4cc7059b1a3e9c795b6c28c",
+      "disp": "943f254ed5e1504131547b35afe3798771cdda33842b7fdc6c0288b8312a44b0",
+      "rough": "b9a516b61b7040a9245ac206642d5f767ad9589a0169c4a1668221429e8a998c"
+    },
+    "source": "https://polyhaven.com/a/asphalt_02"
+  },
+  "bark": {
+    "asset": "bark_platanus",
+    "authors": [
+      "Dimitrios Savva"
+    ],
+    "dimensions_m": [
+      1.5,
+      1.5
+    ],
+    "downloads": {
+      "diff": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/bark_platanus/bark_platanus_diff_2k.jpg",
+      "disp": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/bark_platanus/bark_platanus_disp_2k.jpg",
+      "rough": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/bark_platanus/bark_platanus_rough_2k.jpg"
+    },
+    "files": {
+      "diff": "bark_diff.jpg",
+      "disp": "bark_disp.jpg",
+      "rough": "bark_rough.jpg"
+    },
+    "license": "CC0",
+    "license_url": "https://polyhaven.com/license",
+    "repository": "Poly Haven",
+    "sha256": {
+      "diff": "68b2a75c71674dce0a1139aa0602df7b7e6d26cc0b3286f6e1e6bf33965cfd17",
+      "disp": "fdadbf8c51cc8660fa585b525a135113f7155b31810940877ef7bf28c10c001a",
+      "rough": "97c3971c17f696cea09a6a5c12ae6a83b35080262f6d38024eab99f72b20a617"
+    },
+    "source": "https://polyhaven.com/a/bark_platanus"
+  },
+  "basalt": {
+    "asset": "gravel_concrete_03",
+    "authors": [
+      "Charlotte Baglioni"
+    ],
+    "dimensions_m": [
+      2.1,
+      2.1
+    ],
+    "downloads": {
+      "diff": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/gravel_concrete_03/gravel_concrete_03_diff_2k.jpg",
+      "disp": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/gravel_concrete_03/gravel_concrete_03_disp_2k.jpg",
+      "rough": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/gravel_concrete_03/gravel_concrete_03_rough_2k.jpg"
+    },
+    "files": {
+      "diff": "basalt_diff.jpg",
+      "disp": "basalt_disp.jpg",
+      "rough": "basalt_rough.jpg"
+    },
+    "license": "CC0",
+    "license_url": "https://polyhaven.com/license",
+    "repository": "Poly Haven",
+    "sha256": {
+      "diff": "371a6cbe1f03f1117eb46e2fa26e11f80ac1c7cc361b4807d3990b6eb2704501",
+      "disp": "359b182bf31f44f2dd9213ed4ed87e2235e40fd56b813c033a49d4c045864b63",
+      "rough": "2f1e61c34c46e6f32f5692214997d65afd938dfd2a26d8586bd3bb37d352d882"
+    },
+    "source": "https://polyhaven.com/a/gravel_concrete_03"
+  },
+  "concrete": {
+    "asset": "brushed_concrete_2",
+    "authors": [
+      "Dario Barresi",
+      "Dimitrios Savva"
+    ],
+    "dimensions_m": [
+      2.5,
+      2.5
+    ],
+    "downloads": {
+      "diff": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brushed_concrete_2/brushed_concrete_2_diff_2k.jpg",
+      "disp": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brushed_concrete_2/brushed_concrete_2_disp_2k.jpg",
+      "rough": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brushed_concrete_2/brushed_concrete_2_rough_2k.jpg"
+    },
+    "files": {
+      "diff": "concrete_diff.jpg",
+      "disp": "concrete_disp.jpg",
+      "rough": "concrete_rough.jpg"
+    },
+    "license": "CC0",
+    "license_url": "https://polyhaven.com/license",
+    "repository": "Poly Haven",
+    "sha256": {
+      "diff": "4bc03d76fcc2a706ebb040e6bbc124a2b4b2dfe8c83c3fa14faaddaa0d24f12e",
+      "disp": "80774421a6aa3705710d462a6f21f2a66782ca83a7f95a8b26c464e3815fc43a",
+      "rough": "98f2bb223d77c9f73e8a8bb45e3f0978fda2edb0c68bb5105ee3803704956d9a"
+    },
+    "source": "https://polyhaven.com/a/brushed_concrete_2"
+  },
+  "cutgrass": {
+    "asset": "Grass005",
+    "authors": [
+      "ambientCG / Lennart Demes"
+    ],
+    "download": "https://ambientcg.com/get?file=Grass005_2K-JPG.zip",
+    "files": {
+      "diff": "cutgrass_diff.jpg",
+      "disp": "cutgrass_disp.jpg",
+      "rough": "cutgrass_rough.jpg"
+    },
+    "license": "CC0",
+    "license_url": "https://docs.ambientcg.com/license/",
+    "repository": "ambientCG",
+    "sha256": {
+      "diff": "2acdf15d09e790a114743f21bc0332a86e386cb77c54507323d626f67f0f2e10",
+      "disp": "b58d794d468457cc0e57539fde2bb55905e85d1af3fd692afc0fb064d870937e",
+      "rough": "20c302c4cf059d6676d83528ae7cbf62ca35944e691dc6377a164ce9c31c8e67"
+    },
+    "source": "https://ambientcg.com/view?id=Grass005"
+  },
+  "granite": {
+    "asset": "Granite001B",
+    "authors": [
+      "ambientCG / Lennart Demes"
+    ],
+    "download": "https://ambientcg.com/get?file=Granite001B_2K-JPG.zip",
+    "files": {
+      "diff": "granite_diff.jpg",
+      "disp": "granite_disp.jpg",
+      "rough": "granite_rough.jpg"
+    },
+    "license": "CC0",
+    "license_url": "https://docs.ambientcg.com/license/",
+    "repository": "ambientCG",
+    "sha256": {
+      "diff": "34b89c7630f287b5941e5d452093bad92fcb2dd88dda9166f4075696af0d0ca1",
+      "disp": "b1d14510f499a24a4240afce2faf2ff880757e190287f54b4153d0fe4d1b94f7",
+      "rough": "9a486d9c15f0b43691f9ee131810b6ccdf8924f7ca6f6b10f62eae43b7bb7830"
+    },
+    "source": "https://ambientcg.com/view?id=Granite001B"
+  },
+  "grass": {
+    "asset": "leafy_grass",
+    "authors": [
+      "Charlotte Baglioni"
+    ],
+    "dimensions_m": [
+      2.0,
+      2.0
+    ],
+    "downloads": {
+      "diff": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/leafy_grass/leafy_grass_diff_2k.jpg",
+      "disp": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/leafy_grass/leafy_grass_disp_2k.jpg",
+      "rough": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/leafy_grass/leafy_grass_rough_2k.jpg"
+    },
+    "files": {
+      "diff": "grass_diff.jpg",
+      "disp": "grass_disp.jpg",
+      "rough": "grass_rough.jpg"
+    },
+    "license": "CC0",
+    "license_url": "https://polyhaven.com/license",
+    "repository": "Poly Haven",
+    "sha256": {
+      "diff": "8e1c6d21365d4b89bc5a35ab664da98a78dbc3ab9ba6100474881c8619a5b113",
+      "disp": "de34be0f135a3c92fe6e55cca9501a4cc40e02e84de9cc4c7fefded1da5bd3f3",
+      "rough": "34e1733bf4064b6950a575ff57e78c8b7ff71b63749eb48a49221bd65de6fb4f"
+    },
+    "source": "https://polyhaven.com/a/leafy_grass"
+  },
+  "grit": {
+    "asset": "granular_concrete",
+    "authors": [
+      "Dario Barresi",
+      "Michael Jenkins"
+    ],
+    "dimensions_m": [
+      2.4,
+      2.4
+    ],
+    "downloads": {
+      "diff": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/granular_concrete/granular_concrete_diff_2k.jpg",
+      "disp": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/granular_concrete/granular_concrete_disp_2k.jpg",
+      "rough": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/granular_concrete/granular_concrete_rough_2k.jpg"
+    },
+    "files": {
+      "diff": "grit_diff.jpg",
+      "disp": "grit_disp.jpg",
+      "rough": "grit_rough.jpg"
+    },
+    "license": "CC0",
+    "license_url": "https://polyhaven.com/license",
+    "repository": "Poly Haven",
+    "sha256": {
+      "diff": "37b70522207aff7a3ca7c70118b80ecc2d07a9fee983c2d544c5838e5fe8c8f5",
+      "disp": "908782d5741fdae4bde6bc31d246efdcf91f8549269a2acbecf0280160a1159e",
+      "rough": "a22a69325d033e2fb8751648c7b12918cc50ec3779877da6f2b080502b9e1887"
+    },
+    "source": "https://polyhaven.com/a/granular_concrete"
+  },
+  "paver": {
+    "asset": "concrete_pavement_02",
+    "authors": [
+      "Charlotte Baglioni"
+    ],
+    "dimensions_m": [
+      1.8,
+      1.8
+    ],
+    "downloads": {
+      "diff": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_pavement_02/concrete_pavement_02_diff_2k.jpg",
+      "disp": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_pavement_02/concrete_pavement_02_disp_2k.jpg",
+      "rough": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_pavement_02/concrete_pavement_02_rough_2k.jpg"
+    },
+    "files": {
+      "diff": "paver_diff.jpg",
+      "disp": "paver_disp.jpg",
+      "rough": "paver_rough.jpg"
+    },
+    "license": "CC0",
+    "license_url": "https://polyhaven.com/license",
+    "repository": "Poly Haven",
+    "sha256": {
+      "diff": "a634f169ef1bb928585340f7feac69375b2bbbdfc0448e316dbaebe03bd5bf89",
+      "disp": "1cd3a62c7301db8b679ccc166572ece298b8d4685642bdffc45ddfb516e066e7",
+      "rough": "788dcdd015bafdf8759b83294628dc6cce464a5d38bc98e8f4458373941f8bc7"
+    },
+    "source": "https://polyhaven.com/a/concrete_pavement_02"
+  },
+  "pebble": {
+    "asset": "pebble_embedded_pavement",
+    "authors": [
+      "Charlotte Baglioni"
+    ],
+    "dimensions_m": [
+      1.8,
+      1.8
+    ],
+    "downloads": {
+      "diff": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/pebble_embedded_pavement/pebble_embedded_pavement_diff_1k.jpg",
+      "disp": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/pebble_embedded_pavement/pebble_embedded_pavement_disp_1k.jpg",
+      "rough": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/pebble_embedded_pavement/pebble_embedded_pavement_rough_1k.jpg"
+    },
+    "files": {
+      "diff": "pebble_diff.jpg",
+      "disp": "pebble_disp.jpg",
+      "rough": "pebble_rough.jpg"
+    },
+    "license": "CC0",
+    "license_url": "https://polyhaven.com/license",
+    "repository": "Poly Haven",
+    "sha256": {
+      "diff": "8586489ebcdc0797b4dbb89d8a3e9ae834558bc33467111c7807edc3ece541da",
+      "disp": "5d9604312f66eba3317091fa9041f33afc454c2309ec40dab62081b3386dc7c3",
+      "rough": "de31fe7c3aada0dda13263c6b017cc603733a6ffc23aca04cfde78a3ec570513"
+    },
+    "source": "https://polyhaven.com/a/pebble_embedded_pavement"
+  },
+  "plaster": {
+    "asset": "painted_plaster_wall",
+    "authors": [
+      "Amal Kumar"
+    ],
+    "dimensions_m": [
+      2.0,
+      2.0
+    ],
+    "downloads": {
+      "diff": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/painted_plaster_wall/painted_plaster_wall_diff_2k.jpg",
+      "disp": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/painted_plaster_wall/painted_plaster_wall_disp_2k.jpg",
+      "rough": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/painted_plaster_wall/painted_plaster_wall_rough_2k.jpg"
+    },
+    "files": {
+      "diff": "plaster_diff.jpg",
+      "disp": "plaster_disp.jpg",
+      "rough": "plaster_rough.jpg"
+    },
+    "license": "CC0",
+    "license_url": "https://polyhaven.com/license",
+    "repository": "Poly Haven",
+    "sha256": {
+      "diff": "6fd812ed8dd5be1873c29aeef38ce9bf1fb30a22c6d4b3a12db725e98c26a1be",
+      "disp": "80859875e00fde2c883d37a4eb47728bece60f9eb7c8a907ce40b20d8faf5ed1",
+      "rough": "35aad595469533cc3b7cc209cc6c7e065d660211f02c867f4492d3b371b1fee1"
+    },
+    "source": "https://polyhaven.com/a/painted_plaster_wall"
+  },
+  "sand": {
+    "asset": "playground_sand",
+    "authors": [
+      "eye-candy.xyz"
+    ],
+    "dimensions_m": [
+      2.07,
+      2.07
+    ],
+    "downloads": {
+      "diff": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/playground_sand/playground_sand_diff_1k.jpg",
+      "disp": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/playground_sand/playground_sand_disp_1k.jpg",
+      "rough": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/playground_sand/playground_sand_rough_1k.jpg"
+    },
+    "files": {
+      "diff": "sand_diff.jpg",
+      "disp": "sand_disp.jpg",
+      "rough": "sand_rough.jpg"
+    },
+    "license": "CC0",
+    "license_url": "https://polyhaven.com/license",
+    "repository": "Poly Haven",
+    "sha256": {
+      "diff": "088d1ec47d0caec5c66dc84354ab5ed7cc8ae65d864529d020591f9a62993e2f",
+      "disp": "5758d50afd7be0889b40080c91ee9cc62b6c85d4de0f2b9f868183620b753bc0",
+      "rough": "cf97c214e8b96129c50c13357b6c67a21b61286834f43456f96bade9e0e4b77e"
+    },
+    "source": "https://polyhaven.com/a/playground_sand"
+  },
+  "soil": {
+    "asset": "brown_mud_dry",
+    "authors": [
+      "Rob Tuytel"
+    ],
+    "dimensions_m": [
+      1.3,
+      1.3
+    ],
+    "downloads": {
+      "diff": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brown_mud_dry/brown_mud_dry_diff_2k.jpg",
+      "disp": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brown_mud_dry/brown_mud_dry_disp_2k.jpg",
+      "rough": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brown_mud_dry/brown_mud_dry_rough_2k.jpg"
+    },
+    "files": {
+      "diff": "soil_diff.jpg",
+      "disp": "soil_disp.jpg",
+      "rough": "soil_rough.jpg"
+    },
+    "license": "CC0",
+    "license_url": "https://polyhaven.com/license",
+    "repository": "Poly Haven",
+    "sha256": {
+      "diff": "5f567f61a7e139101441a1209e9c174a4f92dce489b28bb168f6bfd0ca07e411",
+      "disp": "2605b77d118300ca1529c8465cf999edb75f7de5a73fe873842cce7cd60c5c9a",
+      "rough": "f4038e84a4b3b9b7efa95d63d66bbdca27edddb2de9b496084cf140b18d75923"
+    },
+    "source": "https://polyhaven.com/a/brown_mud_dry"
+  },
+  "stucco": {
+    "asset": "white_stucco_02",
+    "authors": [
+      "Dimitrios Savva"
+    ],
+    "dimensions_m": [
+      1.8,
+      1.8
+    ],
+    "downloads": {
+      "diff": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/white_stucco_02/white_stucco_02_diff_2k.jpg",
+      "disp": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/white_stucco_02/white_stucco_02_disp_2k.jpg",
+      "rough": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/white_stucco_02/white_stucco_02_rough_2k.jpg"
+    },
+    "files": {
+      "diff": "stucco_diff.jpg",
+      "disp": "stucco_disp.jpg",
+      "rough": "stucco_rough.jpg"
+    },
+    "license": "CC0",
+    "license_url": "https://polyhaven.com/license",
+    "repository": "Poly Haven",
+    "sha256": {
+      "diff": "794a309cd768446958e7344d058a35626f507fe132fe9160bb4d50434e2e892c",
+      "disp": "0345106fdd8f7344057c3a57abcba9401035a2eb8e7eaa55a7037baa31833b0a",
+      "rough": "7b15871fe2124197e0269f784dd311aca83d6e288457c2f7a02ba5e2584be97b"
+    },
+    "source": "https://polyhaven.com/a/white_stucco_02"
+  },
+  "track": {
+    "asset": "rubberized_track",
+    "authors": [
+      "Charlotte Baglioni"
+    ],
+    "dimensions_m": [
+      2.0,
+      2.0
+    ],
+    "downloads": {
+      "diff": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rubberized_track/rubberized_track_diff_2k.jpg",
+      "disp": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rubberized_track/rubberized_track_disp_2k.jpg",
+      "rough": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rubberized_track/rubberized_track_rough_2k.jpg"
+    },
+    "files": {
+      "diff": "track_diff.jpg",
+      "disp": "track_disp.jpg",
+      "rough": "track_rough.jpg"
+    },
+    "license": "CC0",
+    "license_url": "https://polyhaven.com/license",
+    "repository": "Poly Haven",
+    "sha256": {
+      "diff": "1b7cb225ae8ae7be9cc91f48a234dcd76ed32d4f98a4ac547e0b2f299752438a",
+      "disp": "daee81cfa7ea8cf258b7cfa75cca871c7191b50b1a64f424da57b2f2904882a5",
+      "rough": "9044983e5fe3cbc2c653f8eba2a97f90554b3b15ee355b97c45b00137678a35e"
+    },
+    "source": "https://polyhaven.com/a/rubberized_track"
+  },
+  "turf": {
+    "asset": "grass_ground",
+    "authors": [
+      "Charlotte Baglioni"
+    ],
+    "dimensions_m": [
+      2.51,
+      2.51
+    ],
+    "downloads": {
+      "diff": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/grass_ground/grass_ground_diff_2k.jpg",
+      "disp": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/grass_ground/grass_ground_disp_2k.jpg",
+      "rough": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/grass_ground/grass_ground_rough_2k.jpg"
+    },
+    "files": {
+      "diff": "turf_diff.jpg",
+      "disp": "turf_disp.jpg",
+      "rough": "turf_rough.jpg"
+    },
+    "license": "CC0",
+    "license_url": "https://polyhaven.com/license",
+    "repository": "Poly Haven",
+    "sha256": {
+      "diff": "4272bddc71a7fa659d1deeb13a9df8c42e68a5ac8cde7523187e4a081e028258",
+      "disp": "7871dd774df740647f16341196f60b6680c69f8073046ae9129f4a319685f2db",
+      "rough": "afaed95537e894b8054db38c81712a6d9504b05b560274526621d91d5a95fbe7"
+    },
+    "source": "https://polyhaven.com/a/grass_ground"
+  },
+  "washed": {
+    "asset": "gravel_concrete_04",
+    "authors": [
+      "Dimitrios Savva"
+    ],
+    "dimensions_m": [
+      2.0,
+      2.0
+    ],
+    "downloads": {
+      "diff": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/gravel_concrete_04/gravel_concrete_04_diff_2k.jpg",
+      "disp": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/gravel_concrete_04/gravel_concrete_04_disp_2k.jpg",
+      "rough": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/gravel_concrete_04/gravel_concrete_04_rough_2k.jpg"
+    },
+    "files": {
+      "diff": "washed_diff.jpg",
+      "disp": "washed_disp.jpg",
+      "rough": "washed_rough.jpg"
+    },
+    "license": "CC0",
+    "license_url": "https://polyhaven.com/license",
+    "repository": "Poly Haven",
+    "sha256": {
+      "diff": "43e06b21376c1a470fd85065a86a25e8fd3edc05bffab007b032b6e3bbbed738",
+      "disp": "1de17da722c7165a1410f199e7e6880fc877d9408ac7761e5938a83ca54aa45a",
+      "rough": "7d9db16edc03d38aaeeb4f35396543420ed0e62dab0b59cbab05f12e7fcab1fc"
+    },
+    "source": "https://polyhaven.com/a/gravel_concrete_04"
+  },
+  "wood": {
+    "asset": "oak_wood_planks",
+    "authors": [
+      "Dimitrios Savva"
+    ],
+    "dimensions_m": [
+      1.2,
+      1.2
+    ],
+    "downloads": {
+      "diff": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/oak_wood_planks/oak_wood_planks_diff_1k.jpg",
+      "disp": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/oak_wood_planks/oak_wood_planks_disp_1k.jpg",
+      "rough": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/oak_wood_planks/oak_wood_planks_rough_1k.jpg"
+    },
+    "files": {
+      "diff": "wood_diff.jpg",
+      "disp": "wood_disp.jpg",
+      "rough": "wood_rough.jpg"
+    },
+    "license": "CC0",
+    "license_url": "https://polyhaven.com/license",
+    "repository": "Poly Haven",
+    "sha256": {
+      "diff": "f715ed3e4346e94f971ef8dd61221ff6cc774886c20f65381e01e1dc0bb0a634",
+      "disp": "ddcf07081436d60c855bd21b530e7e7a3b7e4a84d77a748325149cc2df05ef39",
+      "rough": "10ced559145df3c537bf1ccef6dc767ef6c47e134c21a9650bab261fa95ecacf"
+    },
+    "source": "https://polyhaven.com/a/oak_wood_planks"
+  }
+}

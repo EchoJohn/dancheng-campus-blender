@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light"><title>郸城一高与郸城一中 · 材质与构件</title>
+<style>
+:root{--ink:#183531;--green:#126052;--rust:#a14429;--bg:#f6f6f1;--muted:#536963;--line:#d6dcd5;--white:#fff;--wash:#e2ede7;--mono:ui-monospace,'Cascadia Mono','Consolas',monospace}
+*{box-sizing:border-box}body{background:var(--bg);color:var(--ink);font:14px/1.55 'Segoe UI','Microsoft YaHei UI','PingFang SC',sans-serif;margin:0}a{color:var(--green);text-decoration:none}a:hover{text-decoration:underline}button,a,input,select{font:inherit;color:inherit}button,a,select{cursor:pointer;touch-action:manipulation}button,select,input{border-radius:6px;background:#fff;border:1px solid var(--line);color:var(--ink)}button,select{padding:8px 12px}button:hover{background:var(--wash)}button:disabled{opacity:.4;cursor:default}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #c48449;outline-offset:2px}h1,h2,h3,p,figure{margin:0}h1{font-size:24px;font-weight:650;letter-spacing:.04em}h2{font-size:23px;font-weight:650;overflow-wrap:anywhere;line-height:1.35}h3{font-size:15px}strong{font-weight:600}small,.small,.muted{font-size:12px;color:var(--muted)}.mono{font-family:var(--mono)}main{max-width:1490px;margin:auto;padding:25px 36px 40px}.row,header,.info,nav{display:flex;align-items:center;justify-content:space-between;gap:12px}.row.wrap,nav{flex-wrap:wrap}nav a{font-size:13px;font-weight:600}nav{gap:20px;justify-content:flex-start}header{padding-bottom:19px;border-bottom:2px solid var(--ink)}.brand{display:flex;align-items:center;gap:16px}.brand svg{width:54px;color:var(--green)}.kicker{letter-spacing:.14em;color:var(--muted);font-size:12px}
+.fltr{padding:20px 0 17px}.fltr .row{gap:10px}.seg{display:flex;align-items:center;gap:2px}.seg button{white-space:nowrap;font-size:13px;padding:8px 12px;background:transparent;border-color:transparent}.seg button[aria-pressed=true]{color:#fff;background:var(--green)}.seg button:hover{border-color:var(--line)}.fltr select{min-width:140px;max-width:27%;width:21%;height:40px}.search{position:relative;min-width:145px;flex:1}.search input{height:40px;width:100%;padding:8px 34px 8px 35px}.search svg{width:16px;position:absolute;top:12px;left:11px;color:var(--muted)}#clear{background:none;border:0;color:var(--green);font-weight:600;white-space:nowrap}
+.grid{display:grid;grid-template-columns:minmax(280px,30fr) minmax(0,70fr);gap:20px;align-items:start}.paper{background:var(--white);border:1px solid var(--line);border-radius:10px}aside{position:sticky;top:12px;overflow:hidden}.sheet{padding:24px}.rshead{padding:14px 16px 13px;background:#fdfdfa}#list{max-height:min(820px,calc(100vh - 265px));min-height:260px;overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;padding:0 5px}.mat{display:flex;width:100%;align-items:center;gap:11px;text-align:left;border:0;border-top:1px solid #edf0ed;padding:11px 11px;background:transparent;border-radius:0;min-height:66px}.mat .word{min-width:0;flex:1}.mat .word strong,.mat .word small{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.mat .num{text-align:right;font:13px var(--mono);font-variant-numeric:tabular-nums;color:var(--muted)}.mat[aria-pressed=true]{background:var(--wash);box-shadow:inset 3px 0 var(--green)}.chip{display:block;flex:none;width:33px;height:38px;border-radius:4px;border:1px solid #0001;box-shadow:inset 0 0 0 1px #ffffff22}#detail .chip{width:50px;height:55px}
+#picked{display:flex;align-items:flex-start;gap:14px}#kind{color:var(--rust);font-weight:650;letter-spacing:.08em;font-size:12px;margin-bottom:3px}.left{flex:1;min-width:0}#matkey{margin-top:5px;overflow-wrap:anywhere}#facts{display:flex;gap:6px 14px;flex-wrap:wrap;align-items:center;padding:13px 0 12px;font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}#facts b{font-size:15px;color:var(--ink)}#maps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:5px}#maps img{width:100%;display:block;aspect-ratio:1.85;object-fit:cover;border-radius:5px;background:var(--wash)}#maps figcaption{font-size:12px;margin-top:7px}.credit{font-size:12px;color:var(--muted);margin-top:6px}.credit a{color:var(--green);font-weight:650}#explain{background:#f2f6f2;padding:13px 15px;border-radius:6px;margin:16px 0 20px;font-size:13px;line-height:1.65;color:#37574e}#explain p+p{margin-top:5px}#partsTitle{padding-top:17px;border-top:1px solid var(--line)}.tag{font-size:11px;background:#e6eee9;color:var(--green);padding:3px 6px;border-radius:3px;white-space:nowrap}.tag.alt{background:#f6e8dd;color:#97452b}.bindRow{padding:12px 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(140px,auto) 53px;gap:12px;align-items:center;border-bottom:1px solid #e6ebe6}.bindRow small{display:block;margin-top:4px;overflow-wrap:anywhere}.bindRow strong{font-weight:600;overflow-wrap:anywhere}.copy{padding:7px 10px;color:var(--green);font-size:13px}.slot{text-align:right;font-variant-numeric:tabular-nums;font-size:13px}#pager{margin-top:14px;justify-content:flex-end;gap:10px}#pager button{font-size:12px;padding:5px 10px}.help{padding-top:12px;font-size:13px;color:var(--muted)}details p{margin:8px 0 0}summary{cursor:pointer;color:var(--green);font-weight:600}
+footer{padding-top:17px;color:var(--muted);font-size:12px}.alone{padding:30px}#copyField{width:100%;padding:8px;margin-top:10px}#notice{position:fixed;max-width:calc(100% - 22px);bottom:17px;left:50%;transform:translateX(-50%);z-index:100;padding:10px 16px;background:var(--ink);color:#fff;box-shadow:0 4px 9px #0001;border-radius:6px;font-size:13px}
+[hidden]{display:none!important}
+@media(max-width:1090px){main{padding:20px}.grid{grid-template-columns:269px minmax(0,1fr);gap:14px}.sheet{padding:18px}.fltr .row{flex-wrap:wrap}.seg{width:100%}.fltr select{width:23%;max-width:unset;flex:1}.search{flex:1.5}.brand svg{width:41px}.brand{gap:10px}h1{font-size:22px}.bindRow{grid-template-columns:1fr auto;gap:6px}.bindRow>div:first-child{grid-column:1/-1}.slot{text-align:left;display:flex;align-items:center;gap:7px}.slot small{margin:0}.mat{padding:10px 7px;gap:8px}.rshead{padding:12px}.chip{width:27px;height:34px}.mat .word strong{font-size:13px}}
+@media(max-width:780px){.grid{grid-template-columns:minmax(0,1fr)}aside{position:static}#list{min-height:0;max-height:201px}.mat{min-height:60px;padding:7px;gap:10px}.mat .word strong{font-size:14px}.brand svg{display:none}h1{font-size:21px}.fltr .search{flex-basis:100%}.fltr select{min-width:104px;width:calc(50% - 35px);padding:7px}.fltr #clear{padding:7px 0}.fltr .row{gap:8px}.fltr{padding:13px 0}.seg{gap:0;justify-content:space-between}.seg button{padding:6px 9px}header{align-items:flex-start;gap:8px}nav{gap:12px;padding-top:5px}nav a{font-size:12px}.sheet{padding:15px}#maps{gap:7px}.rshead{padding:10px 13px}}
+@media(max-width:510px){main{padding:12px}h1,h2{font-size:19px}header{padding-bottom:12px}nav{flex-direction:column;align-items:flex-end;gap:5px}#matkey{font-size:11px}.seg button{letter-spacing:0;padding:6px 7px}.fltr select{font-size:13px}.fltr select:first-of-type{flex:1.4}#detail .chip{display:none}.bindRow strong{font-size:13px}#picked{gap:7px}.slot{align-items:flex-start;flex-direction:column;gap:3px}#maps img{aspect-ratio:1.3}#maps figcaption{line-height:1.4}#maps figcaption small{display:block}.rshead h3{font-size:14px}}
+</style></head>
+<body>
+<main>
+<header>
+ <div class="brand"><svg viewBox="0 0 67 36" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M1 33h65 M4 33V17h12V9h12V3h12v6h12v8h11v16 M16 17v16m12-24v24M40 9v24M52 17v16 M7 22h6m-6 5h6m6-5h6m-6 5h6m-6-10h6m6 5h6m-6 5h6m-6-10h6m-6-5h6m6 10h6m-6 5h6m-6-10h6m12 5h-6m0 5h6"/></svg><div><div class="kicker">郸城一高与郸城一中</div><h1>材质与构件</h1></div></div>
+ <nav><a href="校园图册.html">校园图册 ↗</a><a href="资料/材质与纹理.md" target="_blank" rel="noopener">贴图说明 ↗</a></nav>
+</header>
+<section class="fltr">
+ <div class="row">
+  <div class="seg" id="campus" aria-label="模型区域"><button>全部</button><button>一高</button><button>一中</button><button>校园路</button><button>校外</button></div>
+  <label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="m15 15 7 7"/></svg><input id="q" type="search" aria-label="搜索材质或构件" placeholder="搜楼名、构件或材质"></label>
+  <select id="part" aria-label="按定位点筛选"></select>
+  <select id="type" aria-label="材质类别"><option>全部材质</option><option>三通道贴图</option><option>带使用痕迹</option><option>窗格属性</option><option>物体覆盖</option></select>
+  <button id="clear">重置</button>
+ </div>
+</section>
+<noscript>请在本地浏览器中允许此文件使用 JavaScript。材质数据已内嵌。</noscript>
+<div class="grid">
+ <aside class="paper"><div class="row rshead"><h3>有效材质</h3><span id="summary" class="small" aria-live="polite"></span></div><div id="list" aria-label="按材质查找物件"></div></aside>
+ <div id="detail" class="paper sheet">
+  <div id="picked"><span id="color" class="chip"></span><div class="left"><p id="kind"></p><h2 id="name"></h2><p class="small" id="matkey"></p></div><button class="copy" id="copyMat">复制材质名</button></div>
+  <div id="facts"></div>
+  <div id="maps"></div><div class="credit" id="credit"></div><div id="explain"></div>
+  <div class="row wrap" id="partsTitle"><h3>使用此材质的构件</h3><span class="small" id="objCount"></span></div>
+  <div id="instances"></div>
+  <div id="pager" class="row"><button id="prev">上一页</button><span id="page" class="small"></span><button id="next">下一页</button></div>
+  <details class="help"><summary>如何在 Blender 里定位和更改</summary>
+   <p>复制构件名，粘贴到大纲视图的搜索框中，选中对应物体。打开材质属性，按此处从 1 开始的槽号核对材质名称。在编辑模式下可用“选择”检查它覆盖的面。</p>
+   <p>同一材质可能供多栋楼共用。要分开改某个构件，先将目标材质设为单用户。网格关联的槽还会随共享网格更新。若希望保留网格链接，可以先把该槽的关联方式设成物体，再为该物体复制材质。改形前请检查物体数据的用户数。</p>
+   <p>部分英文材质额外配有中文检索名。复制按钮会取用工程里的原始名称。色片显示实体视图的材质代表色。三张贴图是原始输入，最终表面还受节点混色、光线、天空与色彩管理影响。索引对应保存时的工程，修改后可用复建脚本更新。</p>
+  </details>
+  <input id="copyField" readonly hidden aria-label="待复制名称">
+ </div>
+ <p class="paper alone" id="none" hidden>当前条件下没有匹配的构件。可切换区域、调整关键词或重置筛选。</p>
+</div>
+<footer id="foot"></footer>
+<footer>模型与说明由 EchoJohn 和项目贡献者提供 · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a> · <a href="https://github.com/EchoJohn/dancheng-campus-blender" target="_blank" rel="noopener">项目主页</a></footer>
+</main>
+<div id="notice" role="status" hidden></div>
+<script>
+'use strict';
+const DB=__DC_BINDINGS__;
+const $=id=>document.getElementById(id),tx=(id,t)=>$(id).textContent=t,fmt=n=>n.toLocaleString('zh-CN');
+function el(tag,cls='',t=''){const b=document.createElement(tag);if(cls)b.className=cls;if(t!=='')b.textContent=t;return b}
+const clean=t=>String(t||'').toLowerCase().replace(/[\s•·\-_.\u3000]/g,'');
+const areaButtons=[...$('campus').children],MAT=DB.mats;
+function walk(g){
+ const v=[];
+ while(g>=0){if(v.includes(g))throw Error('父级循环');v.push(g);g=DB.groups[g][2]}
+ return v
+}
+const parents=DB.groups.map((v,i)=>walk(i));
+const short=t=>t.replace(/^定位 · /,'').replace(/^一中 · /,'');
+const groupWords=parents.map(p=>clean(p.map(i=>DB.groups[i][0]).join(' ')));
+const words=DB.obj.map(([name,g,bind])=>clean(name+' '+DB.mesh[DB.binding[bind][0]][0])+' '+groupWords[g]);
+function kind(m){
+ return m.pbr?'三通道贴图':m.attr.includes('dc_glass')?'窗格属性':m.attr.includes('dc_blade')?'叶片属性':m.attr.includes('dc_rest')?'局部坐标着色':'节点着色'
+}
+const matWords=MAT.map(m=>clean([m.key,m.n,m.alias,...m.attr,m.wear,m.pbr,kind(m),m.pbr&&DB.roles[m.pbr].asset].join(' ')));
+const score=m=>[m.key==='brick'?0:m.key==='stucco'?1:2,m.pbr?0:1,m.wear?0:1,/[\u3400-\u9fff]/.test(m.n)?0:1].join('');
+const order=MAT.map((m,i)=>i).sort((a,b)=>score(MAT[a]).localeCompare(score(MAT[b]))||MAT[a].n.localeCompare(MAT[b].n,'zh-CN'));
+function selectRows(area,part,mode,query){
+ const terms=query.toLowerCase().trim().split(/\s+/).map(clean).filter(Boolean);
+ const rows=MAT.map(()=>({hits:[],users:0,last:-1}));
+ const eligible=MAT.map(m=>mode===1?!!m.pbr:mode===2?!!m.wear:mode===3?m.attr.includes('dc_glass'):true);
+ const selected=DB.groups.map(([n,a],i)=>(area==='全部'||a===area)&&(part<0||parents[i].includes(part)));
+ let count=0;
+ DB.obj.forEach(([name,g,bind],index)=>{
+  if(!selected[g])return;
+  let used=false;
+  for(const slot of DB.binding[bind][1]){
+   const id=slot[0];
+   if(!eligible[id]||(mode===4&&!slot[3]))continue;
+   if(!terms.every(t=>words[index].includes(t)||matWords[id].includes(t)))continue;
+   const r=rows[id];
+   r.hits.push([index,slot]);
+   if(r.last!==index){r.users++;r.last=index}
+   used=true
+  }
+  if(used)count++;
+ });
+ return {rows,visible:order.filter(id=>rows[id].users),count}
+}
+let campus='全部',view,pick=-1,offset=0,delay,notifyTimer;
+const per=7;
+function syncPart(part=-1){
+ areaButtons.forEach(b=>b.setAttribute('aria-pressed',String(campus===b.textContent)));
+ const box=$('part');box.replaceChildren();
+ box.add(new Option('全部定位点','-1'));
+ DB.groups.forEach(([n,a],i)=>{
+  if(campus!=='全部'&&campus!==a)return;
+  const label=(campus==='全部'&&a!=='校外'?a+' / ':'')+short(n);
+  box.add(new Option(label,String(i)))
+ });
+ box.value=Array.from(box.options).some(e=>e.value===String(part))?String(part):'-1';
+}
+function choose(id){
+ pick=id;offset=0;
+ for(const x of $('list').children)x.setAttribute('aria-pressed',String(Number(x.dataset.mid)===pick));
+ show()
+}
+function refresh(){
+ clearTimeout(delay);
+ view=selectRows(campus,Number($('part').value),$('type').selectedIndex,$('q').value);
+ const ids=view.visible,frag=document.createDocumentFragment(),box=$('list');
+ for(const id of ids){
+  const m=MAT[id],b=el('button','mat'),c=el('span','chip'),w=el('span','word');
+  b.dataset.mid=String(id);b.title=m.n+'　'+m.key;c.style.backgroundColor=m.c;
+  w.append(el('strong','',m.alias||m.n),el('small','',kind(m)+(m.wear?' · 旧化':'')));
+  b.append(c,w,el('span','num',fmt(view.rows[id].users)));b.onclick=()=>choose(id);frag.append(b)
+ }
+ box.replaceChildren(frag);box.scrollTop=0;
+ tx('summary',ids.length+' 种  /  '+fmt(view.count)+' 个物件');
+ $('detail').hidden=!ids.length;$('none').hidden=!!ids.length;
+ if(ids.length)choose(ids[0]);else pick=-1;
+}
+function show(){
+ if(pick<0)return;
+ const m=MAT[pick],r=view.rows[pick];
+ $('copyField').hidden=true;
+ tx('name',m.alias||m.n);tx('kind',kind(m)+(m.wear?'   /   使用痕迹':''));
+ $('color').style.backgroundColor=m.c;
+ tx('matkey','实体色 '+m.c+'　·　'+(m.alias?'工程名 '+m.n:'索引 '+m.key));
+ $('facts').replaceChildren();
+ const stat=(v,key)=>{const s=el('span');s.append(el('b','',v),document.createTextNode(' '+key));$('facts').append(s)};
+ stat(fmt(r.users),'件符合筛选');stat(fmt(m.used),'件使用此材质');stat(m.nt,'个有效节点');
+ if(m.pbr)stat(m.scale+' m','纹理周期');
+ const maps=$('maps'),credit=$('credit');maps.replaceChildren();credit.replaceChildren();
+ maps.hidden=credit.hidden=!m.pbr;
+ if(m.pbr){
+  const z=DB.roles[m.pbr];
+  for(const [key,title,sub] of [['diff','底色','sRGB'],['rough','粗糙度','非颜色'],['disp','高度 → 凹凸','非颜色']]){
+   const f=el('figure'),a=el('a'),p=el('img'),c=el('figcaption','',title+'　');
+   a.href='assets/pbr/'+z.files[key];a.target='_blank';a.rel='noopener';
+   p.alt=title+' · '+z.asset;p.src=a.href;a.title='打开 '+z.files[key];a.append(p);c.append(el('small','',sub));
+   f.append(a,c);maps.append(f)
+  }
+  const mate=el('a','',z.asset+' ↗');mate.href=z.source;mate.target='_blank';mate.rel='noopener';
+  credit.append(z.repository+'  /  ',mate,'　'+z.authors.map(a=>a.replace(z.repository+' / ','')).join('、')+'　'+z.license)
+ }
+ const info=$('explain');info.replaceChildren();
+ const add=t=>info.append(el('p','',t));
+ if(m.pbr)add('三张贴图使用米制 UV。底色图与节点配色混合，点击图片可查看原始文件。');
+ if(m.wear)add(m.wear+'。节点组“使用痕迹”的基础强度为 '+m.value+'。有单体调节时，实际效果还会受建筑或场地定位点影响。');
+ if(m.attr.includes('dc_glass'))add('窗格以单片玻璃的局部坐标和差异值控制反射及窗后层次。重做窗扇时保留 dc_glass 属性。');
+ if(m.attr.includes('dc_blade'))add('叶片上的 dc_blade 决定叶脉及边缘变化。改形时保留点属性。');
+ if(m.attr.includes('dc_rest'))add('表面变化使用建模位置 dc_rest。移动或旋转整个物体时，已有纹理会跟随几何。');
+ if(m.override)add('工程中有 '+fmt(m.override)+' 个有效槽按物体指定此材质。下方“物体覆盖”表示物件使用了独立于网格数据的绑定。');
+ if(!info.children.length)add('该材质直接通过着色器节点计算。可以在 Blender 的着色器编辑器中按材质名定位。');
+ showSlots()
+}
+function showSlots(){
+ const rows=view.rows[pick].hits,box=$('instances');
+ tx('objCount',fmt(rows.length)+' 个有效槽');box.replaceChildren();
+ for(const [oi,s] of rows.slice(offset,offset+per)){
+  const [name,gi,b]=DB.obj[oi],[mid]=DB.binding[b],[meshname,shared]=DB.mesh[mid],[id,slot,n,override]=s;
+  const row=el('div','bindRow'),left=el('div','left'),right=el('div','slot');
+  const g=DB.groups[gi],category=g[1]==='校外'?g[0]:g[1]+' / '+short(g[0]);
+  left.append(el('strong','',name),el('small','',category+'　·　'+(shared>1?'网格共用 '+fmt(shared)+' 次':'独立网格')));
+  left.title='网格数据　'+meshname;
+  right.append(el('span',override?'tag alt':'tag',override?'物体覆盖':'网格绑定'),el('small','','槽 '+slot+'   ·   '+fmt(n)+' 面'));
+  const bcopy=el('button','copy','复制');bcopy.title='复制物件名';bcopy.setAttribute('aria-label','复制 '+name);bcopy.onclick=()=>copy(name);
+  row.append(left,right,bcopy);box.append(row)
+ }
+ $('pager').hidden=rows.length<=per;
+ $('prev').disabled=offset<=0;$('next').disabled=offset+per>=rows.length;
+ tx('page',(1+Math.floor(offset/per))+' / '+Math.ceil(rows.length/per))
+}
+function toast(msg){clearTimeout(notifyTimer);tx('notice',msg);$('notice').hidden=false;notifyTimer=setTimeout(()=>$('notice').hidden=true,2300)}
+async function copy(t){
+ const box=$('copyField');box.hidden=true;
+ try{await navigator.clipboard.writeText(t);toast('已复制　'+t)}
+ catch(e){
+  box.value=t;box.hidden=false;box.focus();box.select();
+  try{if(document.execCommand('copy')){box.hidden=true;toast('已复制　'+t);return}}catch(ignored){}
+  toast('已选中名称，可以手动复制')
+ }
+}
+function linkIn(){
+ let key='';try{key=decodeURIComponent(location.hash.slice(1))}catch(e){}
+ const part=key?DB.groups.findIndex(p=>p[0]===key):-1;
+ campus=part>=0?DB.groups[part][1]:'全部';
+ $('q').value='';$('type').selectedIndex=0;
+ syncPart(part);refresh()
+}
+for(const b of areaButtons)b.onclick=()=>{campus=b.textContent;syncPart();refresh()};
+$('clear').onclick=()=>{campus='全部';$('q').value='';$('type').selectedIndex=0;syncPart();refresh()};
+$('q').oninput=()=>{clearTimeout(delay);delay=setTimeout(refresh,115)};
+$('part').onchange=$('type').onchange=refresh;
+$('prev').onclick=()=>{if(offset>0){offset-=per;showSlots()}};
+$('next').onclick=()=>{if(offset+per<view.rows[pick].hits.length){offset+=per;showSlots()}};
+$('copyMat').onclick=()=>{if(pick>=0)copy(MAT[pick].n)};
+tx('foot','本版共 '+fmt(DB.obj.length)+' 个网格物件、'+MAT.length+' 种材质和 '+Object.keys(DB.roles).length+' 组图像纹理。统计只包含有面使用的槽，链接副本按物件分别计数。校外分组含展示台。');
+window.addEventListener('hashchange',linkIn);
+linkIn();
+</script>
+</body></html>

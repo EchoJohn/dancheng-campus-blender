@@ -1,0 +1,402 @@
+{
+  "01": {
+    "scene": "model",
+    "long": 4800,
+    "samples": 80
+  },
+  "02": {
+    "scene": "street",
+    "long": 3600,
+    "samples": 72
+  },
+  "03": {
+    "scene": "street",
+    "long": 3600,
+    "samples": 64
+  },
+  "04": {
+    "scene": "street",
+    "long": 2400,
+    "samples": 56
+  },
+  "05": {
+    "scene": "street",
+    "long": 3000,
+    "samples": 56
+  },
+  "06": {
+    "scene": "street",
+    "long": 2400,
+    "samples": 56
+  },
+  "07": {
+    "scene": "street",
+    "long": 3000,
+    "samples": 56
+  },
+  "08": {
+    "scene": "street",
+    "long": 3300,
+    "samples": 64
+  },
+  "09": {
+    "scene": "street",
+    "long": 2400,
+    "samples": 56
+  },
+  "10": {
+    "scene": "street",
+    "long": 9000,
+    "samples": 72
+  },
+  "11": {
+    "scene": "street",
+    "long": 2400,
+    "samples": 56
+  },
+  "12": {
+    "scene": "street",
+    "long": 2400,
+    "samples": 56
+  },
+  "13": {
+    "scene": "street",
+    "long": 3000,
+    "samples": 56
+  },
+  "14": {
+    "scene": "street",
+    "long": 2700,
+    "samples": 56
+  },
+  "15": {
+    "scene": "street",
+    "long": 2400,
+    "samples": 56
+  },
+  "16": {
+    "scene": "street",
+    "long": 2400,
+    "samples": 56
+  },
+  "17": {
+    "scene": "street",
+    "long": 3000,
+    "samples": 60
+  },
+  "18": {
+    "scene": "street",
+    "long": 2400,
+    "samples": 56
+  },
+  "19": {
+    "scene": "street",
+    "long": 3000,
+    "samples": 56
+  },
+  "20": {
+    "scene": "street",
+    "long": 3000,
+    "samples": 64
+  },
+  "21": {
+    "scene": "street",
+    "long": 3000,
+    "samples": 60
+  },
+  "22": {
+    "scene": "model",
+    "long": 3840,
+    "samples": 72
+  },
+  "23": {
+    "scene": "street",
+    "long": 2400,
+    "samples": 56
+  },
+  "24": {
+    "scene": "street",
+    "long": 2400,
+    "samples": 56
+  },
+  "25": {
+    "scene": "street",
+    "long": 2400,
+    "samples": 56
+  },
+  "26": {
+    "scene": "street",
+    "long": 2400,
+    "samples": 56
+  },
+  "27": {
+    "scene": "street",
+    "long": 3000,
+    "samples": 64
+  },
+  "28": {
+    "scene": "street",
+    "long": 2400,
+    "samples": 56
+  },
+  "29": {
+    "scene": "street",
+    "long": 2400,
+    "samples": 56
+  },
+  "30": {
+    "scene": "street",
+    "long": 2400,
+    "samples": 56
+  },
+  "31": {
+    "scene": "street",
+    "long": 2400,
+    "samples": 56
+  },
+  "32": {
+    "scene": "street",
+    "long": 2700,
+    "samples": 56
+  },
+  "33": {
+    "scene": "street",
+    "long": 2400,
+    "samples": 56
+  },
+  "34": {
+    "scene": "street",
+    "long": 2880,
+    "samples": 56
+  },
+  "35": {
+    "scene": "street",
+    "long": 2700,
+    "samples": 56
+  },
+  "36": {
+    "scene": "street",
+    "long": 2700,
+    "samples": 56
+  },
+  "37": {
+    "scene": "street",
+    "long": 2700,
+    "samples": 64
+  },
+  "38": {
+    "scene": "street",
+    "long": 2700,
+    "samples": 64
+  },
+  "39": {
+    "scene": "street",
+    "long": 2700,
+    "samples": 64
+  },
+  "40": {
+    "scene": "street",
+    "long": 2700,
+    "samples": 64
+  },
+  "41": {
+    "scene": "street",
+    "long": 2700,
+    "samples": 64
+  },
+  "42": {
+    "scene": "street",
+    "long": 2700,
+    "samples": 64
+  },
+  "43": {
+    "scene": "model",
+    "long": 3840,
+    "samples": 72
+  },
+  "44": {
+    "scene": "dawn",
+    "long": 3180,
+    "samples": 64
+  },
+  "45": {
+    "scene": "dawn",
+    "long": 3180,
+    "samples": 64
+  },
+  "46": {
+    "scene": "dawn",
+    "long": 3180,
+    "samples": 64
+  },
+  "47": {
+    "scene": "street",
+    "long": 3180,
+    "samples": 64
+  },
+  "48": {
+    "scene": "street",
+    "long": 2700,
+    "samples": 56
+  },
+  "49": {
+    "scene": "dawn",
+    "long": 2700,
+    "samples": 56
+  },
+  "50": {
+    "scene": "dawn",
+    "long": 3840,
+    "samples": 72
+  },
+  "51": {
+    "scene": "dawn",
+    "long": 3180,
+    "samples": 64
+  },
+  "52": {
+    "scene": "dawn",
+    "long": 3180,
+    "samples": 64
+  },
+  "53": {
+    "scene": "dawn",
+    "long": 3180,
+    "samples": 64
+  },
+  "54": {
+    "scene": "dawn",
+    "long": 3180,
+    "samples": 64
+  },
+  "55": {
+    "scene": "street",
+    "long": 2700,
+    "samples": 56
+  },
+  "56": {
+    "scene": "dawn",
+    "long": 3180,
+    "samples": 64
+  },
+  "57": {
+    "scene": "dawn",
+    "long": 2700,
+    "samples": 56
+  },
+  "58": {
+    "scene": "dawn",
+    "long": 2700,
+    "samples": 56
+  },
+  "59": {
+    "scene": "street",
+    "long": 2700,
+    "samples": 56
+  },
+  "60": {
+    "scene": "dawn",
+    "long": 3180,
+    "samples": 64
+  },
+  "61": {
+    "scene": "dawn",
+    "long": 2700,
+    "samples": 56
+  },
+  "62": {
+    "scene": "dawn",
+    "long": 2700,
+    "samples": 56
+  },
+  "63": {
+    "scene": "street",
+    "long": 3840,
+    "samples": 72
+  },
+  "64": {
+    "scene": "dawn",
+    "long": 3180,
+    "samples": 64
+  },
+  "65": {
+    "scene": "dawn",
+    "long": 2700,
+    "samples": 56
+  },
+  "66": {
+    "scene": "dawn",
+    "long": 2700,
+    "samples": 56
+  },
+  "67": {
+    "scene": "dawn",
+    "long": 3840,
+    "samples": 72
+  },
+  "68": {
+    "scene": "dawn",
+    "long": 3180,
+    "samples": 64
+  },
+  "69": {
+    "scene": "dawn",
+    "long": 3180,
+    "samples": 64
+  },
+  "70": {
+    "scene": "street",
+    "long": 2700,
+    "samples": 56
+  },
+  "71": {
+    "scene": "dawn",
+    "long": 3180,
+    "samples": 64
+  },
+  "72": {
+    "scene": "street",
+    "long": 2700,
+    "samples": 56
+  },
+  "73": {
+    "scene": "dawn",
+    "long": 2700,
+    "samples": 56
+  },
+  "74": {
+    "scene": "street",
+    "long": 3840,
+    "samples": 72
+  },
+  "75": {
+    "scene": "street",
+    "long": 3840,
+    "samples": 72
+  },
+  "76": {
+    "scene": "dawn",
+    "long": 3840,
+    "samples": 72
+  },
+  "77": {
+    "scene": "street",
+    "long": 2700,
+    "samples": 56
+  },
+  "78": {
+    "scene": "dawn",
+    "long": 2700,
+    "samples": 56
+  },
+  "79": {
+    "scene": "model",
+    "long": 4800,
+    "samples": 80
+  },
+  "80": {
+    "scene": "street",
+    "long": 2700,
+    "samples": 56
+  }
+}
