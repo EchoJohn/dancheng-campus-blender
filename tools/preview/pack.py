@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-only
-"""Write an overview and a detailed colored glTF, plus a binary STL for GitHub."""
+"""Write compressed overview and detail GLBs for the web viewer."""
 from collections import defaultdict
 from pathlib import Path
 import gzip
@@ -15,70 +15,6 @@ CREDIT = ('Dancheng Campus | EchoJohn and contributors | CC BY-NC-SA 4.0 | '
           'https://github.com/EchoJohn/dancheng-campus-blender')
 ROOT = Path(__file__).resolve().parents[2]
 GEO = ROOT / 'docs/model'
-
-
-def relief(folder):
-    # Millimetre-thin paint is invisible in an untextured STL. Represent a few
-    # court boundaries with a shallow bevel. These are marks on the display
-    # model, and do not move the actual web or Blender playing surfaces.
-    pieces = []
-
-    def ridge(xy, width=.36, height=.25, ground=.026):
-        xy = np.array(xy, dtype=float)
-        edges = np.roll(xy, -1, axis=0)-xy
-        normal = np.c_[edges[:, 1], -edges[:, 0]]
-        normal /= np.linalg.norm(normal, axis=1, keepdims=True)
-        side = (normal+np.roll(normal, 1, axis=0)) * .5
-        side /= np.maximum(.5, np.sum(side*side, axis=1, keepdims=True))
-        sections = [np.column_stack([xy+side*delta, np.full(len(xy), ground+z)])
-                    for delta, z in [(-width, -.07), (0., height), (width, -.07)]]
-        for outer, inner in zip(sections, sections[1:] + sections[:1]):
-            a, b = outer, np.roll(outer, -1, axis=0)
-            c, d = np.roll(inner, -1, axis=0), inner
-            pieces.extend((np.stack([a, d, b], axis=1), np.stack([b, d, c], axis=1)))
-
-    def rect(x, y, dx, dy, width=.23, height=.20):
-        a, b = dx*.5, dy*.5
-        ridge([(x-a, y-b), (x+a, y-b), (x+a, y+b), (x-a, y+b)], width, height)
-
-    for x, a, b, r in [(-53.5, 432.194695, 347.805305, 36.5),
-                        (-39.26, -204.40, -204.4-(200-np.pi*37.95), 37.65)]:
-        for radius in [r, r+4*1.22, r+8*1.22]:
-            ring = [(x+radius*np.cos(t), cy+radius*np.sin(t))
-                    for cy, begin in [(a, 0), (b, np.pi)]
-                    for t in np.linspace(begin, begin+np.pi, 49)]
-            ridge(ring, .44, .38)
-    rect(-53.5, 390, 68, 96, .36, .30)
-    ridge([(-53.5+9.15*np.cos(t), 390+9.15*np.sin(t))
-           for t in np.linspace(0, 2*np.pi, 32, endpoint=False)], .31, .28)
-    for x, y, z, dx, dy in np.load(folder/'courts.npy'):
-        rect(x, y, dx, dy, .32, .32)
-    rect(-.58, -21.47, 221.5, 16.96, .35, .24)
-    return np.vstack(pieces).astype('f')
-
-
-def write_stl(folder):
-    tri = np.vstack([np.load(folder/'native.npy'), relief(folder)])
-    # Suppress coincident facets, including ones with the opposite winding.
-    vertices, ids = np.unique(tri.reshape(-1, 3), axis=0, return_inverse=True)
-    _, unique = np.unique(np.sort(ids.reshape(-1, 3), axis=1), axis=0, return_index=True)
-    tri = tri[np.sort(unique)]
-    a, b, c = tri.transpose(1, 0, 2)
-    n = np.cross(b-a, c-a)
-    d = np.linalg.norm(n, axis=1)
-    ok = d > .0000002
-    val = np.zeros(ok.sum(), dtype=[('n', '<3f4'), ('v', '<(3,3)f4'), ('attr', '<u2')])
-    val['n'] = n[ok] / d[ok, None]
-    val['v'] = tri[ok]
-    assert np.isfinite(val['v']).all() and val.dtype.itemsize == 50
-    path = GEO/'campus.stl'
-    header = b'Dancheng Campus | EchoJohn and contributors | CC BY-NC-SA 4.0 | metres'
-    with path.open('wb') as f:
-        f.write(header.ljust(80, b' '))
-        f.write(struct.pack('<I', len(val)))
-        f.write(val.tobytes())
-    assert path.stat().st_size == 84+len(val)*50 < 9_900_000
-    print('STL', len(val), 'triangles', path.stat().st_size, 'bytes')
 
 
 def chunks(model, lite):
@@ -209,7 +145,6 @@ def make_glb(model, lite, name):
 if __name__ == '__main__':
     folder = Path(sys.argv[1])
     GEO.mkdir(parents=True, exist_ok=True)
-    write_stl(folder)
     with np.load(folder/'model.npz') as m:
         loaded = {k: m[k] for k in m.files}
     records = {n: make_glb(loaded, n == 'overview', n) for n in ('overview', 'detail')}

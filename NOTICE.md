@@ -6,8 +6,7 @@ Dancheng Campus in Blender · EchoJohn and contributors
 - 代码采用 [GNU GPL 3.0](LICENSE)（GPL-3.0-only）。覆盖建模与校核程序、图册程序、HTML 模板中的程序部分，以及构建工具。分发适用 GPL 的程序及其修改版时，请遵守许可中的源代码和通知要求。
 - 原创模型、图册、效果图、图纸及说明文字采用 [CC BY-NC-SA 4.0](LICENSES/CC-BY-NC-SA-4.0.txt)。仅限非商业使用。分享时须署名、附许可链接并注明改动，分享改编作品时须遵守相同方式共享条款。 [中文简要说明](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans)。推荐署名格式为“郸城一高与郸城一中 · EchoJohn 和项目贡献者”，附上[项目网址](https://github.com/EchoJohn/dancheng-campus-blender)、许可链接和改动说明。
 
-
-原模型的轻量化三维预览同样采用 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans)。为便于在无材质白模中辨认场地，部分球场与跑道边界用浅浮雕表示。
+原模型的轻量化三维预览同样采用 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans)。
 
 ## 第三方素材
 

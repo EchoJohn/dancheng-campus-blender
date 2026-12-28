@@ -9,5 +9,4 @@ assets/pbr/manifest.json -text
 *.py text eol=lf
 *.md text eol=lf
 *.html text eol=lf
-*.stl binary
 *.gz binary
