@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f7f6f1">
+<title>郸城一高与郸城一中 · 三维预览</title>
+<meta name="description" content="在线旋转、缩放郸城一高和郸城一中的三维校园模型，查看教学楼、运动场与校园路。">
+<meta property="og:title" content="郸城一高与郸城一中">
+<meta property="og:image" content="https://echojohn.github.io/dancheng-campus-blender/images/DC_01.jpg">
+<link rel="icon" href="viewer/campus.svg" type="image/svg+xml">
+<link rel="stylesheet" href="viewer/style.css">
+<link rel="modulepreload" href="viewer/geometry.js">
+<link rel="modulepreload" href="viewer/engine.js">
+<link rel="preload" href="model/manifest.json" as="fetch" crossorigin>
+<script type="module" src="viewer/app.js"></script>
+</head>
+<body>
+<svg aria-hidden="true" style="display:none" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 18 6M6 6h12v12"/></symbol>
+  <symbol id="get" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
+  <symbol id="tag" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+  <symbol id="cube" viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7Zm0 20V12M3 7l9 5 9-5"/></symbol>
+  <symbol id="plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+  <symbol id="minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+  <symbol id="back" viewBox="0 0 24 24"><path d="M4 9a8.5 8.5 0 1 1 .5 7M4 4v5h5"/></symbol>
+  <symbol id="expand" viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m4 0h6v-6"/></symbol>
+  <symbol id="plan" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="2"/><path d="M10 4v16M10 11h10"/></symbol>
+  <symbol id="info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.6"/></symbol>
+  <symbol id="picture-icon" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="9" r="1.5"/><path d="m4 17 5-4 3 2 4-5 5 6"/></symbol>
+  <symbol id="cross" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+  <symbol id="hand" viewBox="0 0 24 24"><path d="M5 9a7 7 0 0 1 14 0v6a7 7 0 0 1-14 0zM12 6v4"/></symbol>
+  <symbol id="next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+</svg>
+
+<header class="mast">
+  <a href="#all" class="brand" data-scene="all" aria-label="郸城一高与郸城一中，回到全景">
+    <img src="viewer/campus.svg" width="38" height="38" alt="">
+    <div><h1>郸城一高与郸城一中</h1><span lang="en">DANCHENG CAMPUS</span></div>
+  </a>
+  <nav id="areas" aria-label="校区视角">
+    <button data-scene="all" aria-pressed="true">双校区</button>
+    <button data-scene="north">郸城一高</button>
+    <button data-scene="south">郸城一中</button>
+    <button data-scene="street">校园路</button>
+  </nav>
+  <div class="links">
+    <a class="github" href="https://github.com/EchoJohn/dancheng-campus-blender" target="_blank" rel="noopener">GitHub <svg><use href="#arrow"/></svg></a>
+    <a class="download" href="https://github.com/EchoJohn/dancheng-campus-blender/releases/download/v1.0.0/dancheng-campus-1.0.0.blend" aria-label="下载精细版 Blender 工程，约 382 MB" title="精细版 Blender 工程 · 382 MB"><svg><use href="#get"/></svg>下载工程</a>
+  </div>
+</header>
+<main id="stage" aria-label="双校区三维视图">
+  <canvas id="campus" tabindex="0" aria-label="三维模型。拖动旋转，滚轮缩放，右键拖动平移。也可使用方向键、加减键和 Home 键。" aria-describedby="instructions"></canvas>
+  <div id="pins"></div>
+  <div id="controls" class="float group">
+    <button id="detail" title="按需加载更多门窗和构件，约 11 MB" aria-pressed="false"><svg><use href="#cube"/></svg><span>增强细节</span></button>
+    <button id="labels" title="切换地点标注" aria-pressed="true"><svg><use href="#tag"/></svg>标注</button>
+    <button id="clay" title="切换白模与彩色模型" aria-pressed="false"><i class="swatch"></i>白模</button>
+  </div>
+  <button id="north" class="float icon" title="转向正北" aria-label="转向正北">
+    <svg id="needle" viewBox="-25 -25 50 50" aria-hidden="true">
+      <text x="0" y="-13" fill="currentColor" font-size="10" stroke="none" font-weight="700" text-anchor="middle">N</text>
+      <path fill="#a23a23" stroke="none" d="M0-9 6 6 0 3-6 6Z"/>
+      <path fill="#8a9694" stroke="none" d="m0 17 6-11-6-3-6 3Z"/>
+    </svg>
+  </button>
+  <aside class="tools" aria-label="视图工具">
+    <div class="float">
+      <button class="icon" id="in" title="放大" aria-label="放大"><svg><use href="#plus"/></svg></button>
+      <button class="icon" id="out" title="缩小" aria-label="缩小"><svg><use href="#minus"/></svg></button>
+    </div>
+    <div class="float">
+      <button class="icon" id="top" title="切换俯视" aria-label="切换俯视" aria-pressed="false"><svg><use href="#plan"/></svg></button>
+      <button class="icon" id="reset" title="回到当前视角" aria-label="重置当前视角"><svg><use href="#back"/></svg></button>
+      <button class="icon" id="fullscreen" title="全屏" aria-label="全屏"><svg><use href="#expand"/></svg></button>
+    </div>
+  </aside>
+  <div id="hints">
+    <button id="help" class="float" aria-haspopup="dialog"><svg><use href="#info"/></svg><span>预览说明</span></button>
+    <span class="hint desktop"><svg><use href="#hand"/></svg>拖动旋转　滚轮缩放　右键平移</span>
+    <span class="hint touch">单指旋转　双指缩放或平移</span>
+  </div>
+  <div class="visuals">
+  <a class="float" href="https://v.douyin.com/K-nRNqtEx9c/" target="_blank" rel="noopener noreferrer" title="这个赛道怎么能没有郸城一高"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M5 3 17 10 5 17Z"/></svg>渲染视频</a>
+  <button id="original" class="float" aria-haspopup="dialog" title="查看此处的 Blender 渲染图"><svg><use href="#picture-icon"/></svg>看原图</button>
+  </div>
+  <div class="toast" id="message" role="status" hidden></div>
+  <div id="loading" aria-live="polite">
+    <img src="images/DC_01.jpg" alt="双校区全景" fetchpriority="high">
+    <div class="meter"><strong id="progress">正在载入双校区</strong><progress max="1" value="0" aria-label="载入进度"></progress></div>
+  </div>
+  <div id="fallback" hidden>
+    <img id="still" src="images/DC_01.jpg" alt="双校区全景">
+    <div class="float"><b id="reason">当前设备无法启用三维视图</b><span>下方可浏览渲染图</span><button id="retry">重新加载</button></div>
+  </div>
+  <noscript><div class="static">启用 JavaScript 后可旋转模型，也可以<a href="https://github.com/EchoJohn/dancheng-campus-blender/blob/main/docs/model/campus.stl">在 GitHub 查看白模</a>。</div></noscript>
+</main>
+<footer>
+  <nav id="views" aria-label="常用取景点"></nav>
+  <div class="caption">
+    <p>受 GitHub 预览限制，部分建筑和材质已简化。<a href="https://github.com/EchoJohn/dancheng-campus-blender/releases/tag/v1.0.0" target="_blank" rel="noopener">获取精细版</a></p>
+    <a href="https://github.com/EchoJohn/dancheng-campus-blender/blob/main/NOTICE.md" target="_blank" rel="noopener">EchoJohn　·　CC BY-NC-SA 4.0</a>
+  </div>
+</footer>
+<dialog id="about">
+  <div class="dhead"><h2>预览说明</h2><button class="icon close" aria-label="关闭"><svg><use href="#cross"/></svg></button></div>
+  <p>GitHub 站内可直接预览的 STL 白模上限为 10 MB。这个彩色网页也采用了轻量模型，门窗、树木、材质和光影与完整工程有差别。选择「看原图」可对照 Blender 渲染。</p>
+  <p id="instructions">拖动旋转，滚轮缩放，右键或按住 Shift 拖动平移。双击可放大局部。触屏可用双指平移与缩放。键盘方向键调整视角，+ 和 − 缩放，Home 复位。</p>
+  <p>模型按公开影像估建，未经实地测绘。原创模型与图像采用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans" rel="noopener" target="_blank">CC BY-NC-SA 4.0</a>，仅限非商业使用。分享时请署名、注明改动，并以相同方式共享改编作品。</p>
+  <div class="dlinks"><a href="https://github.com/EchoJohn/dancheng-campus-blender/blob/main/docs/model/campus.stl" target="_blank" rel="noopener">GitHub 白模 ↗</a><a href="https://github.com/EchoJohn/dancheng-campus-blender/releases/tag/v1.0.0" target="_blank" rel="noopener">精细版与完整图册 ↗</a></div>
+</dialog>
+<dialog id="gallery">
+  <div class="dhead"><h2 id="photoTitle">双校区全景</h2><button class="icon close" aria-label="关闭原图"><svg><use href="#cross"/></svg></button></div>
+  <img id="photo" alt="Blender 渲染图">
+  <div class="dlinks"><button id="prev" aria-label="上一张">← 上一张</button><span id="counter"></span><button id="nextPic" aria-label="下一张">下一张 →</button></div>
+</dialog>
+</body>
+</html>

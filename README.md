@@ -1,10 +1,16 @@
-# 郸城一高与郸城一中 · 校园路两侧
+# 郸城一高与郸城一中
 
-**Dancheng Campus in Blender**　河南省周口市郸城县 · 双校区外观复原
+**Dancheng Campus in Blender**　双校区外观复原
 
-![从一中上方向北望，近处为一中，越过校园路是一高](docs/images/DC_76.jpg)
+[![双校区全景](docs/images/DC_01.jpg)](https://echojohn.github.io/dancheng-campus-blender/)
 
-从郸城一中的办公楼往北看，近处是两排教学楼，中间横过校园路，路对面是郸城一高。两座校园位于同一个可编辑的 Blender 工程中。切换到街景就能沿校园路对照两座大门。
+**[在线预览彩色 3D 模型](https://echojohn.github.io/dancheng-campus-blender/)**　·　[下载精细版 Blender 工程](https://github.com/EchoJohn/dancheng-campus-blender/releases/download/v1.0.0/dancheng-campus-1.0.0.blend)
+
+> 受 GitHub 预览限制，在线模型简化了门窗、植被和材质。[站内单色预览](docs/model/campus.stl)的文件上限为 [10 MB](https://docs.github.com/en/repositories/working-with-files/using-files/working-with-non-code-files#3d-file-viewer)。
+
+两座校园共用一个可编辑的 Blender 工程。
+
+**渲染示例**　[《这个赛道怎么能没有郸城一高》](https://v.douyin.com/K-nRNqtEx9c/)
 
 ## 下载 v1.0.0
 

@@ -1,0 +1,14 @@
+{
+  "overview": {
+    "file": "overview.glb.gz",
+    "bytes": 3991477,
+    "triangles": 471193,
+    "sha256": "f2051bbc8c021ea28032d0df19a558c8cd127524e318ead686c69347a83a40a9"
+  },
+  "detail": {
+    "file": "detail.glb.gz",
+    "bytes": 11047627,
+    "triangles": 1604712,
+    "sha256": "28a36b71144e24cc2cad7803cb902301d3e17eeed8a0b510cabf0d0255fa4307"
+  }
+}

@@ -1,6 +1,8 @@
 # 两院外观
 
-[返回工程首页](../README.md)
+[在线预览彩色 3D 模型](https://echojohn.github.io/dancheng-campus-blender/) · [返回工程首页](../README.md)
+
+**渲染示例**　[《这个赛道怎么能没有郸城一高》](https://v.douyin.com/K-nRNqtEx9c/)
 
 ![两院与校园路的西南轴测视图](images/DC_01.jpg)
 
